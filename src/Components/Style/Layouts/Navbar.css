@@ -1,0 +1,204 @@
+/* Fixed Navbar Styles */
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: white;
+  padding: 20px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.5);
+  z-index: 1000;
+}
+
+/* Push down the body content */
+body {
+  padding-top: 25px; /* Adjust based on header height */
+}
+
+/* Remove list bullet points */
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+/* If <li> elements are used, apply the same */
+li {
+  list-style: none;
+}
+
+/* Navigation Styles */
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between; /* Ensure space between items */
+}
+
+/* Nav List Styles */
+.nav-list {
+  list-style-type: none;
+  display: flex;
+  margin: 0;
+  padding: 0;
+  align-items: center;
+}
+
+/* Nav List Item Styles */
+.nav-list li {
+  margin: 5px 5px;
+}
+
+/* Link Styles */
+.nav-list a {
+  text-decoration: none;
+  color: black;
+  padding: 5px 10px 5px 5px;
+  border-radius: 2px;
+  transition: background-color 0.5s, color 0.5s;
+  width: 120px;
+  font-size: 12px;
+  font-weight: 500;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Hover Effects for Links */
+.nav-list a:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+  color: blueviolet;
+  font-weight: 600;
+}
+
+/* Focus Styles */
+.nav-list a:focus {
+  /*outline: 2px solid lightblue;*/
+  outline: 0px solid none;
+}
+
+/* Right-Aligned Section */
+.topnav-right {
+  margin-left: auto;
+}
+
+/* Dropdown Styles */
+.dropdown {
+  position: relative;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: white;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  min-width: 170px;
+  z-index: 1;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+  margin-left: -60px;
+}
+
+/* Dropdown Item Styles */
+.dropdown-content li {
+  padding: 10px 25px;
+}
+
+.dropdown-content li a {
+  display: block;
+  color: black;
+  text-align: left;
+}
+
+/* Hover Effects for Dropdown Items */
+.dropdown-content li a:hover {
+  background-color: gray;
+  color: blueviolet;
+}
+
+/* Profile Image Styles */
+.Profileimage {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  border: 1px solid gray;
+}
+
+/* Hamburger Button */
+.hamburger {
+  display: none;
+  font-size: 20px; /*Size Hamburger Button*/
+  cursor: pointer;
+  padding: 10px;
+  margin-right: 10px;
+}
+
+/*Media Queries for Larger Screens*/ 
+@media (min-width: 769px) {
+  .nav-list {
+    flex-direction: row;
+    justify-content: center; /* Centers the items */
+    width: 100%; /* Ensure it takes full width for centering */
+  }
+}
+
+/* Responsive Styles for Mobile */
+@media (max-width: 768px) {
+  /* Show hamburger icon on mobile */
+  .hamburger {
+    display: block;
+    height: 20px;
+  }
+
+  /* Collapse the navigation list by default */
+  .nav-list {
+    display: none;
+    width: 100%;
+    flex-direction: column;
+    background-color: white;
+    position: absolute;
+    top: 60px; /* Adjust based on header height */
+    left: 0;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  }
+
+  .nav-list li {
+    margin: 10px 0;
+    text-align: center;
+  }
+
+  /* Toggle visibility when active */
+  .nav-list.active {
+    display: flex;
+  }
+}
+
+  /*cart*/
+  .cart-link {
+    text-decoration: none; /* Optional: remove underline */
+  }
+
+  .cart-container {
+    display: flex;
+    align-items: center; /* Center items vertically */
+    float: left;
+  }
+
+  .cart-icon {
+    width: 25px;
+    height: 25px;
+    margin-right: 8px; /* Space between icon and count */
+    margin-bottom: 3px;
+  }
+
+  .cart-count {
+    margin-left: -20px;
+    margin-bottom: 25px;
+    border-radius: 50%;
+    background-color: red; /* Optional: background color */
+    color: white; /* Text color */
+    border-radius: 30%; /* Optional: make it circular */
+    padding: 2px 5px; /* Adjust as needed */
+    font-size: 10px; /* Adjust font size */
+  }
+
+  /*cart*/
+

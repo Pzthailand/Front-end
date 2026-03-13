@@ -1,0 +1,136 @@
+.product-form-item1 { grid-area: header; }
+.product-form-item2 { grid-area: menu; }
+.product-form-item3 { grid-area: main; }
+.product-form-item4 { grid-area: footer; }
+
+#root{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.product-form-container {
+  display: grid;
+  grid-template-areas:
+    'header header header header header header'
+    'menu main main main main main'
+    'menu footer footer footer footer footer';   
+  gap: 5px;
+  background-color: none;
+}
+
+.product-form-container > div {
+  background-color: none;
+  text-align: left;
+  padding: 0px 0px;
+  font-size: 25px;
+  transition: transform 0.3s, box-shadow 0.3s;
+  cursor: pointer;
+}
+
+.product-form-container > div:hover {
+  transform: translateY(-0px);
+  /*box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);*/
+}
+
+.product-form-item1 {
+  /*background-color: white;*/
+  margin-top: 50px;
+  margin-bottom: 15px;
+  z-index: 1;
+}
+
+.product-form-item2{
+  background-color: white;
+  float: left;
+  text-align: left;
+  width: 250px;
+}
+
+.product-form-item3 {
+  /*background-color: violet;*/
+  float: left;
+  text-align: left;
+  width: 1080px;
+}
+
+.product-loadmore {
+  width: 200px;
+  height: 40px;
+  font-size: 13px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 600;
+  background-color: violet;
+  color: white;
+  border-radius: 5px;
+  float: right;
+}
+
+.product-loadmore:hover {
+  color: black;
+  background-color: rgb(223, 223, 223);
+} 
+
+@media screen and (max-width: 768px) {
+  .product-form-container {
+    display: grid;
+    grid-template-areas:
+      'header header header'
+      'menu main main'
+      'menu footer footer';   
+    gap: 5px;
+    background-color: none;
+  }
+
+  .product-form-container > div {
+    background-color: none;
+    text-align: left;
+    padding: 0px 0px;
+    font-size: 25px;
+    transition: transform 0.3s, box-shadow 0.3s;
+    cursor: pointer;
+  }
+  
+  .product-form-container > div:hover {
+    transform: translateY(-0px);
+    /*box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);*/
+  }
+  
+  .product-form-item1 {
+    /*background-color: white;*/
+    max-width: 385px;
+    margin-top: 50px;
+    margin-bottom: 15px;
+    z-index: 1;
+  }
+  
+  .product-form-item2{
+    background-color: white;
+    float: left;
+    text-align: left;
+    max-width: 150px;
+  }
+  
+  .product-form-item3 {
+    /*background-color: violet;*/
+    float: left;
+    text-align: left;
+    width: 235px;
+  }
+  
+  .product-loadmore {
+    width: 150px;
+    height: 40px;
+    font-size: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 600;
+    background-color: violet;
+    color: white;
+    border-radius: 5px;
+    float: left;
+  }
+  
+  .product-loadmore:hover {
+    color: black;
+    background-color: rgb(223, 223, 223);
+  }
+}
+ 
